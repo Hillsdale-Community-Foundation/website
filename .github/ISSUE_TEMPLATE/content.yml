@@ -1,0 +1,17 @@
+name: Content update
+description: Change text, images, events, or blog posts.
+labels: ["content", "needs-triage"]
+body:
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change?
+      description: Paste the exact new text and say where it goes. Attach images if needed.
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Needed by (optional)
+    validations:
+      required: false

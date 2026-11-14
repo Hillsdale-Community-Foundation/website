@@ -1,0 +1,17 @@
+name: Request
+description: Ask for a new feature, page, or improvement.
+labels: ["request", "needs-triage"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need and why?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: What does "done" look like?
+      description: Acceptance criteria help the automated agent get it right the first time.
+    validations:
+      required: false

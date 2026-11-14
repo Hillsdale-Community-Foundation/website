@@ -4,6 +4,7 @@
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
+    "types": ["vitest/globals", "node"],
     "noEmit": true,
     "esModuleInterop": true,
     "module": "esnext",
