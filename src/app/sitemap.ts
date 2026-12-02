@@ -1,6 +1,9 @@
 import { MetadataRoute } from 'next'
 import { getAllPosts } from '../lib/api'
 
+// Required for `output: 'export'` (static GitHub Pages build) on Next 15+.
+export const dynamic = 'force-static'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.SITE_URL || 'https://www.hillsdalecommunityfoundation.org'
 
