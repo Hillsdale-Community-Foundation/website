@@ -1,0 +1,56 @@
+name: Claude agent
+
+# Moving an issue to "To do" on the project board = add the `ready` label
+# (the board's built-in workflow or you, manually). That label starts the agent.
+# Comment `@claude ...` on an issue or PR to ask for follow-up changes.
+
+on:
+  issues:
+    types: [labeled]
+  issue_comment:
+    types: [created]
+  pull_request_review_comment:
+    types: [created]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  id-token: write
+
+jobs:
+  implement:
+    if: >
+      (github.event_name == 'issues' && github.event.label.name == 'ready') ||
+      (github.event_name != 'issues' && contains(github.event.comment.body, '@claude') &&
+       contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.comment.author_association))
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: claude-${{ github.event.issue.number || github.event.pull_request.number }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+
+      - run: npm ci
+
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_args: >-
+            --allowedTools "Bash(npm:*),Bash(npx:*),Bash(git:*)"
+          prompt: |
+            ${{ github.event_name == 'issues' && format('Implement issue #{0}: {1}
+
+            {2}
+
+            Follow AGENTS.md and CONTRIBUTING.md: add or update unit tests, update docs, use conventional commits.
+            Run `npm run typecheck`, `npx vitest run` and `npm run build` and make sure they pass.
+            Open a pull request whose body ends with "Closes #{0}". Do not merge it; the repository owner reviews and approves deploys.', github.event.issue.number, github.event.issue.title, github.event.issue.body) || '' }}

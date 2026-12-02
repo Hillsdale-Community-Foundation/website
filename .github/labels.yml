@@ -1,0 +1,8 @@
+# Source of truth for repository labels; synced by .github/workflows/labels.yml
+- {name: bug, color: d73a4a, description: Something is broken}
+- {name: request, color: a2eeef, description: New feature or improvement}
+- {name: content, color: fbca04, description: Text, image, or blog updates}
+- {name: task, color: c5def5, description: Maintenance or chore}
+- {name: needs-triage, color: ededed, description: Awaiting owner review and prioritization}
+- {name: ready, color: 0e8a16, description: Approved - the agent will pick this up and open a PR}
+- {name: agent-working, color: 5319e7, description: Agent is implementing this issue}
