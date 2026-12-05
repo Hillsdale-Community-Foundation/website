@@ -82,9 +82,9 @@ export default function Programs() {
                 </div>
               </div>
             </section>            <section className="bg-white bg-opacity-95 rounded-lg shadow-md p-6">
-              <h2 className="text-2xl font-semibold mb-4">Hillsdale Assistance Team (HAT)</h2>
+              <h2 className="text-2xl font-semibold mb-4">Homeless Assistant Trust of Southwest (HAT-SW)</h2>
               <p className="text-lg mb-4">
-                HAT provides support to neighbors in need through community outreach and assistance programs.
+                HAT-SW provides support to neighbors in need through community outreach and assistance programs.
               </p>
               <div className="bg-green-50 p-4 rounded">
                 <p>Monthly Meetings: 2nd Tuesday at 7:00 PM</p>

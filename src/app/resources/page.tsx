@@ -20,12 +20,12 @@ export default function Resources() {
 
           <div className="space-y-8">
             <section className="bg-white bg-opacity-95 rounded-lg shadow-md p-8">
-              <h2 className="text-2xl font-semibold mb-4">Hillsdale Assistance Team (HAT)</h2>
+              <h2 className="text-2xl font-semibold mb-4">Homeless Assistant Trust of Southwest (HAT-SW)</h2>
               <p className="text-lg mb-6">
-                HAT provides support to neighbors in need through community outreach and assistance programs.
+                HAT-SW provides support to neighbors in need through community outreach and assistance programs.
               </p>
               <div className="bg-green-50 p-6 rounded-lg">
-                <h3 className="font-semibold mb-3">How HAT Helps:</h3>
+                <h3 className="font-semibold mb-3">How HAT-SW Helps:</h3>
                 <ul className="list-disc list-inside space-y-2">
                   <li>Emergency assistance for community members</li>
                   <li>Connecting neighbors with available resources</li>
