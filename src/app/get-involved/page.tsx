@@ -19,7 +19,7 @@ export default function GetInvolved() {
               <ul className="list-disc list-inside space-y-2 mb-6">
                 <li>Join the Usual Suspects cleanup crew</li>
                 <li>Help with the annual book sale</li>
-                <li>Participate in HAT meetings</li>
+                <li>Participate in HAT-SW meetings</li>
                 <li>Support community events</li>
               </ul>
               <Link href="/contact" className="inline-block bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700">
@@ -56,8 +56,8 @@ export default function GetInvolved() {
                 <p>Join our first Saturday monthly clean-ups with the Usual Suspects.</p>
               </div>
               <div>
-                <h3 className="text-xl font-medium mb-2">HAT Program</h3>
-                <p>Support our neighbors in need through the Hillsdale Assistance Team.</p>
+                <h3 className="text-xl font-medium mb-2">HAT-SW Program</h3>
+                <p>Support our neighbors in need through the Homeless Assistant Trust of Southwest (HAT-SW).</p>
               </div>
             </div>
           </section>

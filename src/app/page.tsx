@@ -39,8 +39,8 @@ export default function Home() {
               <p className="mt-2 text-sm text-gray-600">First Saturday of each month, outside Basics Market</p>
             </div>
             <div className="bg-white bg-opacity-90 p-6 rounded-lg shadow-md">
-              <h2 className="text-2xl font-bold mb-4">Hillsdale Assistance Team</h2>
-              <p>HAT meets the 2nd Tuesday of each month at 7:00 PM via Zoom.</p>
+              <h2 className="text-2xl font-bold mb-4">Homeless Assistant Trust of Southwest (HAT-SW)</h2>
+              <p>HAT-SW meets the 2nd Tuesday of each month at 7:00 PM via Zoom.</p>
             </div>
           </div>
 

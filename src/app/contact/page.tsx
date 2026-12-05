@@ -60,10 +60,10 @@ export default function Contact() {
                   </div>
                   
                   <div className="border-l-4 border-green-500 pl-4">
-                    <h3 className="font-semibold text-lg mb-2">HAT Assistance</h3>
+                    <h3 className="font-semibold text-lg mb-2">HAT-SW</h3>
                     <p className="text-gray-600 mb-2">Need community support?</p>
                     <a href="/programs" className="text-hillsdale-blue hover:underline font-medium">
-                      Contact HAT team →
+                      Contact HAT-SW →
                     </a>
                   </div>
                   
